@@ -1,6 +1,45 @@
-# Getting Started with Create React App
+# 6Math - 6th Grade Honors Math Practice
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+An interactive web application designed for 6th grade honors math students to practice integer operations and other mathematical concepts. This application provides practice problems aligned with advanced 6th grade curriculum standards.
+
+## Features
+
+- **Unit-based curriculum structure** - Organized by units matching classroom instruction
+- **Unit 2: Integer Operations** - Practice with positive and negative numbers including:
+  - Addition and subtraction with integers
+  - Multiplication and division with integers
+  - Word problems involving real-world integer applications
+  - Visual number line representations
+  - Step-by-step explanations for each problem
+- **Adaptive difficulty levels** - Problems adjust to student performance
+- **Immediate feedback** - Students get instant verification and detailed explanations
+- **Progress tracking** - Score tracking to monitor improvement
+
+## Getting Started
+
+### Prerequisites
+- Node.js (version 14 or higher)
+- npm or yarn package manager
+
+### Installation
+
+1. Clone the repository:
+```bash
+git clone https://github.com/texassplat/6math.git
+cd 6math
+```
+
+2. Install dependencies:
+```bash
+npm install
+```
+
+3. Start the development server:
+```bash
+npm start
+```
+
+The application will open in your browser at [http://localhost:3000](http://localhost:3000)
 
 ## Available Scripts
 
